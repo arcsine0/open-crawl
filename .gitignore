@@ -1,0 +1,35 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Common Crawl datasets: large, never commit
+data/commoncrawl/*
+!data/commoncrawl/.gitkeep
+!data/commoncrawl/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+tmp/
+.cache/
+
+# Local exports / generated data
+exports/
+*.parquet
+*.arrow
